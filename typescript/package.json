@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@strands-agents/sdk": "^0.2.1"
+  }
+}
